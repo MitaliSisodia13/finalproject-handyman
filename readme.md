@@ -11,6 +11,7 @@ Welcome to the Handyman Services website repository! This platform offers a rang
 - [Usage](#usage)
 - [Deployment](#deployment)
 - [Technologies Used](#technologies-used)
+- [Images](Screesnshots of each features)
 
 ## Website Structure
 
@@ -119,3 +120,12 @@ Each page is carefully crafted to provide a seamless and informative experience 
 - JavaScript
 - FontAwesome for icons
 - Google Fonts for font styles
+
+
+## Images
+
+Here's an image showcasing our services:
+
+
+## Mitali
+![Handyman Services](images/handyman_home.jpg)
