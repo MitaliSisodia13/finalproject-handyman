@@ -134,7 +134,7 @@ Here's an image showcasing our services:
 
 ## Samrudhi
 ![landscaping Services](images/landscape_1.jpg)
-![landscaping Services](images/landscape_2.jpg)
+![landscaping Services](images/lanscape_2.jpg)
 ![landscaping Services](images/landscape_3.jpg)
 ![landscaping Services](images/landscape_4.jpg)
 
