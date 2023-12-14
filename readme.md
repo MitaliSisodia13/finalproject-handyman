@@ -129,3 +129,22 @@ Here's an image showcasing our services:
 
 ## Mitali
 ![Handyman Services](images/handyman_home.jpg)
+![Handyman Services](images/handyman_1.jpg)
+![Handyman Services](images/handyman_2.jpg)
+
+## Samrudhi
+![landscaping Services](images/landscape_1.jpg)
+![landscaping Services](images/landscape_2.jpg)
+![landscaping Services](images/landscape_3.jpg)
+![landscaping Services](images/landscape_4.jpg)
+
+## Sourav
+![Booking Services](images/booking_1.jpg)
+![Booking Services](images/booking_2.jpg)
+![Booking Services](images/booking_3.jpg)
+
+## Manav
+![Kitchen Services](images/cleaning_11.jpg)
+![Kitchen Services](images/cleaning_2.jpg)
+![Kitchen Services](images/cleaning_3.jpg)
+![Kitchen Services](images/cleaning_3.jpg)
