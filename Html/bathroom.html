@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <link rel="icon" href="resources/images/landscape_icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Exo+2:wght@500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/befaf_style.css">
+    <link rel="stylesheet" href="../css/page_style_manav.css">
+    <link rel="stylesheet" href="../css/style_main_bt.css">
+    <script src="../js/bathroom.js"></script>
+    <title>Bathroom Cleaning Service</title>
+</head>
+
+<body>
+    <!-- Page header and nav -->
+ <div class="page_head fixed-header dflex">
+    <header class="dflex">
+        <img  src="../images/logo-removebg-final.png" alt="">
+        <p id="title1">Bathroom Cleaning Service</p>
+    </header>
+    <nav class="dflex">
+        <a class="navlink" href="../Html/home.html">Home</a>
+        <a class="navlink" href="../Html/handyman_home.html">Handyman</a>
+        <a class="navlink" href="../Html/landscape_main.html">Landscape</a>
+        <a class="navlink" href="../Html/cleaning.html">Cleaning</a>
+        <a class="navlink" href="../Html/booking.html">Booking</a>
+    </nav>   
+    <ul class="menu">
+        <li><a class="menuItem" href="../Html/home.html">Home</a></li>
+        <li><a class="menuItem" href="../Html/handyman_home.html">Handyman</a></li>
+        <li><a class="menuItem" href="../Html/landscape_main.html">Landscape</a></li>
+        <li><a class="menuItem" href="../Html/cleaning.html">Cleaning</a></li>
+        <li><a class="menuItem" href="../Html/booking.html">Booking</a></li>
+    </ul>
+    <button class="hamburger">
+        <!-- material icons https://material.io/resources/icons/ -->
+        <i class="menuIcon material-icons">menu</i>
+        <i class="closeIcon material-icons">close</i>
+    </button> 
+  </div>
+<main>
+        <div class="bghead_gr dflex">
+            <h1>Bathroom Cleaning Service</h1>
+            <p>Clean your daily use space to stay away from illness</p>
+            <p></p>
+        </div>
+        <h2 class="packages-heading">Bathroom Cleaning Packages</h2>
+
+    <div class="packages-container">
+        <div class="package">
+            <h3>Toilet Cleaning</h3>
+            <p>Includes thorough cleaning of the toilet.</p>
+            <p>Price: $49 CAD</p>
+            <a href="#booking-section" class="book-now-btn">Book Now</a>
+        </div>
+
+        <div class="package">
+            <h3>Toilet + Freshroom</h3>
+            <p>Complete cleaning of the toilet and freshroom.</p>
+            <p>Price: $99 CAD</p>
+            <a href="#booking-section" class="book-now-btn">Book Now</a>
+        </div>
+
+        <div class="package">
+            <h3>Toilet + Full Bathroom</h3>
+            <p>Extensive cleaning of the toilet and full bathroom.</p>
+            <p>Price: $149 CAD</p>
+            <a href="#booking-section" class="book-now-btn">Book Now</a>
+        </div>
+    </div>
+
+    <div class="separator"></div>
+
+        <div class=reviews-heading> 
+            <h2> Customer testimonials </h2>
+            
+            
+            <div class="img-comp-row">
+            <div class="img-comp-container">
+              <div class="img-comp-img">
+                <img src="../images/clean_bt.jpg" width="400" height="300">
+              </div>
+              <div class="img-comp-img img-comp-overlay">
+                <img src="../images/dirty_bt.jpg" width="400" height="300">
+              </div>
+              <p class="testimonial">Joe John - " Fantastic service! My toilet looks brand new."</p>
+            </div>
+            
+            <div class="img-comp-container">
+              <div class="img-comp-img">
+                <img src="../images/clean_bt1.jpg" width="400" height="300">
+              </div>
+              <div class="img-comp-img img-comp-overlay">
+                <img src="../images/dirty_bt1.jpg" width="400" height="300">
+              </div>
+              <p class="testimonial">Lisa Liam - " I am loving the service! My bath lawn looks damn clean."</p>
+            </div>
+            <div class="img-comp-container">
+              <div class="img-comp-img">
+                <img src="../images/clean_bt3.jpg" width="400" height="300">
+              </div>
+              <div class="img-comp-img img-comp-overlay">
+                <img src="../images/dirty_bt3.jpg" width="400" height="300">
+              </div>
+              <p class="testimonial">Keith Bravo - " Wonderful Service! My bathtub was so yellowish before but after the cleaning service it looks so bright"</p>
+            </div>
+            </div>
+
+            <div class="booking-form" id="booking-section">
+                <h2>Book Your Service</h2>
+                <form id="serviceBookingForm">
+                    <div class="form-group">
+                        <label for="serviceType">Type of Service:</label>
+                        <select id="serviceType" name="serviceType">
+                            <option value="bathroom">Bathroom Cleaning</option>
+                            <option value="bedroom">Bedroom Cleaning</option>
+                            <option value="kitchen">Kitchen Cleaning</option>
+                        </select>
+                    </div>
+        
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+        
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+        
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number:</label>
+                        <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+                        <span class="error-message">Please enter a valid 10-digit mobile number.</span>
+                    </div>
+        
+                    <div class="form-group">
+                        <label for="description">Describe Your Cleaning Needs:</label>
+                        <textarea id="description" name="description" rows="4"></textarea>
+                    </div>
+        
+                    <button type="button" class="submit-btn" onclick="submitForm()">Book Now</button>
+                </form>
+            </div>
+            <script>
+                initComparisons();
+            </script>
+            <script src="../js/bathroom.js"></script>
+</main>
+
+           <!--Footer-->
+      <footer class="footer reveal">
+        <div class="footer-content">
+          <!-- Footer Menu -->
+          <ul class="footer-menu">
+            <li><a class="navlink" href="../Html/home.html">Home</a></li>
+            <li><a class="navlink" href="../Html/handyman_home.html">Handyman</a></li>
+            <li><a class="navlink" href="../Html/landscape_main.html">Landscape</a></li>
+            <li><a class="navlink" href="../Html/cleaning.html">Cleaning</a></li>
+            <li><a class="navlink" href="../Html/booking.html">Booking</a></li>
+          </ul>
+      
+          <!-- Contact Button -->
+          <button class="contact-button">Contact Us</button>
+      
+          <!-- Social Icons -->
+          <ul class="footer-social-icons">
+            <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+          </ul>
+          
+          <!-- Newsletter Signup Form -->
+          <div class="newsletter-signup">
+            <p>Subscribe to our newsletter</p>
+            <form>
+              <input type="email" placeholder="Enter your email" required>
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+      
+          <!-- About Section -->
+          <div class="footer-about">
+            <p>About Us</p>
+            <p class="para">At Handyman, we are committed to providing top-notch home maintenance solutions to our community. Our skilled team brings years of experience in cleaning, landscaping, and a wide array of handyman services. We believe in delivering quality, efficiency, and reliability to every job, ensuring that your home or business is in the best hands.</p>
+          </div>
+      
+          <!-- Contact Information -->
+          <div class="footer-contact-info">
+            <p>Contact Information</p>
+            <p><i class="fas fa-envelope"></i> email@example.com</p>
+            <p><i class="fas fa-phone"></i> +1234567890</p>
+          </div>
+        </div>
+      </footer>
+    <!-- <footer >footer</footer> -->
+    <script src="../js/main.js"></script>
+    <script src="../js/validation.js"></script>
+    <script>
+
+
+      window.addEventListener('scroll', function () {
+          let header = document.querySelector('.fixed-header');
+          let nava = document.querySelectorAll('.navlink');
+          let title = document.querySelector('#title1');
+
+          if (window.scrollY > 0) {
+              header.classList.add('scrolled');
+
+
+              title.classList.remove('colorchange');
+              title.classList.add('colorblue');
+              for (i = 0; i < nava.length; i++) {
+                  nava[i].classList.remove('colorchange');
+                  nava[i].classList.add('colorblue');
+              }
+
+          } else {
+              header.classList.remove('scrolled');
+
+              title.classList.add('colorchange');
+              title.classList.remove('colorblue');
+              for (i = 0; i < nava.length; i++) {
+                  nava[i].classList.add('colorchange');
+                  nava[i].classList.remove('colorblue');
+              }
+          }
+      });
+
+
+  </script>
+        </body>
+
+       
+        
+        </html>

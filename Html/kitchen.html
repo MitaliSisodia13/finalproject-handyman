@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+  <link rel="icon" href="resources/images/landscape_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Exo+2:wght@500&display=swap"
+      rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/page_style_manav.css">
+    <link rel="stylesheet" href="../css/style_main_kt.css">
+    <script src="../js/bathroom.js"></script>
+    <title>Kitchen Cleaning Service</title>
+</head>
+
+<body>
+    
+    <!-- Page header and nav -->
+ <div class="page_head fixed-header dflex">
+    <header class="dflex">
+        <img  src="../images/logo-removebg-final.png" alt="">
+        <p id="title1">Kitchen Cleaning Service</p>
+    </header>
+    <nav class="dflex">
+        <a class="navlink" href="../Html/home.html">Home</a>
+        <a class="navlink" href="../Html/handyman_home.html">Handyman</a>
+        <a class="navlink" href="../Html/landscape_main.html">Landscape</a>
+        <a class="navlink" href="../Html/cleaning.html">Cleaning</a>
+        <a class="navlink" href="../Html/booking.html">Booking</a>
+    </nav>   
+    <ul class="menu">
+        <li><a class="menuItem" href="../Html/home.html">Home</a></li>
+        <li><a class="menuItem" href="../Html/handyman_home.html">Handyman</a></li>
+        <li><a class="menuItem" href="../Html/landscape_main.html">Landscape</a></li>
+        <li><a class="menuItem" href="../Html/cleaning.html">Cleaning</a></li>
+        <li><a class="menuItem" href="../Html/booking.html">Booking</a></li>
+    </ul>
+    <button class="hamburger">
+        <!-- material icons https://material.io/resources/icons/ -->
+        <i class="menuIcon material-icons">menu</i>
+        <i class="closeIcon material-icons">close</i>
+    </button> 
+  </div>
+    
+<main>
+        <div class="bghead_gr dflex">
+            <h1>Kitchen Cleaning Service</h1>
+            <p>Cooking place should be cleaned to stay away from germs</p>
+            <p></p>
+        </div>
+
+        <h2 class="packages-heading">Kitchen Cleaning Packages</h2>
+
+        <div class="packages-container">
+            <div class="package">
+                <h3>Gas Stove Cleaning</h3>
+                <p>Includes thorough cleaning of the toilet.</p>
+                <p>Price: $49 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+    
+            <div class="package">
+                <h3>Dish-washer Cleaning</h3>
+                <p>Complete cleaning of the toilet and freshroom.</p>
+                <p>Price: $49 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+    
+            <div class="package">
+                <h3>Chimney Cleaning</h3>
+                <p>Extensive cleaning of the toilet and full bathroom.</p>
+                <p>Price: $99 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+        </div>
+        <div class="packages-container">
+            <div class="package">
+                <h3>Gas Stove + Dish-Washer Cleaning</h3>
+                <p>Includes thorough cleaning of the toilet.</p>
+                <p>Price: $99 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+    
+            <div class="package">
+                <h3>Gas Stove + Chimney + Dish-Washer Cleaning</h3>
+                <p>Complete cleaning of the toilet and freshroom.</p>
+                <p>Price: $149 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+    
+            <div class="package">
+                <h3>Full Bedroom Kitchen</h3>
+                <p>Extensive cleaning of the toilet and full bathroom.</p>
+                <p>Price: $399 CAD</p>
+                <a href="#booking-section" class="book-now-btn">Book Now</a>
+            </div>
+        </div>
+
+        <div class="separator"></div>
+        <h2 class="packages-heading">FAQ</h2>
+        <div class="faq-section">
+            <div class="question" onclick="toggleAnswer('kq1')">How often should I have my kitchen professionally cleaned?</div>
+            <div class="answer" id="kq1">The frequency of professional kitchen cleaning depends on factors such as usage, cooking habits, and the size of the kitchen. As a general guideline, a deep cleaning every 3 to 6 months is recommended.</div>
+    
+            <div class="question" onclick="toggleAnswer('kq2')">What kitchen surfaces do you clean?</div>
+            <div class="answer" id="kq2">We clean a variety of kitchen surfaces including countertops, appliances, cabinets, and floors. Our team uses specialized cleaning solutions to ensure thorough and safe cleaning.</div>
+    
+            <div class="question" onclick="toggleAnswer('kq3')">Do you provide eco-friendly cleaning options for the kitchen?</div>
+            <div class="answer" id="kq3">Yes, we offer eco-friendly cleaning options for the kitchen. Our environmentally friendly products are effective in removing grease and grime while being safe for your family and the environment.</div>
+    
+            <!-- Add more FAQ items as needed -->
+    
+            <div class="question" onclick="toggleAnswer('kq4')">How long does a kitchen cleaning session usually take?</div>
+            <div class="answer" id="kq4">The duration of a kitchen cleaning session depends on the size and condition of the kitchen. On average, it can take anywhere from 2 to 4 hours for a comprehensive cleaning.</div>
+        </div>
+        <script src="../js/bedroom.js"></script>
+        <div class="separator"></div>
+
+        <div class="booking-form" id="booking-section">
+            <h2>Book Your Service</h2>
+            <form id="serviceBookingForm">
+                <div class="form-group">
+                    <label for="serviceType">Type of Service:</label>
+                    <select id="serviceType" name="serviceType">
+                        <option value="bathroom">Bathroom Cleaning</option>
+                        <option value="bedroom">Bedroom Cleaning</option>
+                        <option value="kitchen">Kitchen Cleaning</option>
+                    </select>
+                </div>
+    
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+    
+                <div class="form-group">
+                    <label for="mobile">Mobile Number:</label>
+                    <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+                    <span class="error-message">Please enter a valid 10-digit mobile number.</span>
+                </div>
+    
+                <div class="form-group">
+                    <label for="description">Describe Your Cleaning Needs:</label>
+                    <textarea id="description" name="description" rows="4"></textarea>
+                </div>
+    
+                <button type="button" class="submit-btn" onclick="submitForm()">Book Now</button>
+            </form>
+        </div>
+    
+</main>
+ <!--Footer-->
+ <footer class="footer reveal">
+    <div class="footer-content">
+      <!-- Footer Menu -->
+      <ul class="footer-menu">
+        <li><a class="navlink" href="../Html/home.html">Home</a></li>
+        <li><a class="navlink" href="../Html/handyman_home.html">Handyman</a></li>
+        <li><a class="navlink" href="../Html/landscape_main.html">Landscape</a></li>
+        <li><a class="navlink" href="../Html/cleaning.html">Cleaning</a></li>
+        <li><a class="navlink" href="../Html/booking.html">Booking</a></li>
+      </ul>
+  
+      <!-- Contact Button -->
+      <button class="contact-button">Contact Us</button>
+  
+      <!-- Social Icons -->
+      <ul class="footer-social-icons">
+        <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+        <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a></li>
+      </ul>
+      
+      <!-- Newsletter Signup Form -->
+      <div class="newsletter-signup">
+        <p>Subscribe to our newsletter</p>
+        <form>
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+  
+      <!-- About Section -->
+      <div class="footer-about">
+        <p>About Us</p>
+        <p class="para">At Handyman, we are committed to providing top-notch home maintenance solutions to our community. Our skilled team brings years of experience in cleaning, landscaping, and a wide array of handyman services. We believe in delivering quality, efficiency, and reliability to every job, ensuring that your home or business is in the best hands.</p>
+      </div>
+  
+      <!-- Contact Information -->
+      <div class="footer-contact-info">
+        <p>Contact Information</p>
+        <p><i class="fas fa-envelope"></i> email@example.com</p>
+        <p><i class="fas fa-phone"></i> +1234567890</p>
+      </div>
+    </div>
+  </footer>
+<!-- <footer >footer</footer> -->
+<script src="../js/main.js"></script>
+<script src="../js/validation.js"></script>
+<script>
+
+
+  window.addEventListener('scroll', function () {
+      let header = document.querySelector('.fixed-header');
+      let nava = document.querySelectorAll('.navlink');
+      let title = document.querySelector('#title1');
+
+      if (window.scrollY > 0) {
+          header.classList.add('scrolled');
+
+
+          title.classList.remove('colorchange');
+          title.classList.add('colorblue');
+          for (i = 0; i < nava.length; i++) {
+              nava[i].classList.remove('colorchange');
+              nava[i].classList.add('colorblue');
+          }
+
+      } else {
+          header.classList.remove('scrolled');
+
+          title.classList.add('colorchange');
+          title.classList.remove('colorblue');
+          for (i = 0; i < nava.length; i++) {
+              nava[i].classList.add('colorchange');
+              nava[i].classList.remove('colorblue');
+          }
+      }
+  });
+
+
+</script>
+</body>
+</html>
